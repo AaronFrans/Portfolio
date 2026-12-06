@@ -21,6 +21,33 @@ export default [
         </div>
     </div>
     `, "#306230"),
+    new ProjectData("Resized Reality", "Resized Reality", "img/projects/ResizedReality_Resize.gif", `
+    <div class="paragraph">
+        <strong>Resized Reality</strong> is a 2D cyberpunk puzzle platformer made in a team of five for the <strong>Patch Notes v1.0</strong> game jam, with the theme <em>"The Error is the Feature"</em>. You play in a neon cyberspace where reality is unstable and every bug is a hidden mechanic.<br />
+        I was one of four programmers on the team, with a fifth member on music and sound effects. My main parts were the <strong>game design</strong>, the <strong>character controller</strong> and the <strong>phasing through walls</strong> mechanic.
+    </div>
+
+    <div class="paragraph">
+        The game is built around three "glitch" mechanics:
+        <ul>
+            <li><strong>Phasing through walls</strong> to find hidden paths.</li>
+            <li><strong>Falling UI buttons</strong> that drop into the level and reshape the world.</li>
+            <li><strong>Resizing the game window</strong> to change the level itself.</li>
+        </ul>
+    </div>
+
+    <div class="paragraph center">
+        <div class="notice">
+        Play it for free on <a href="https://nocturnalnemesis.itch.io/resized-reality" target="_blank">itch.io</a>.
+        </div>
+    </div>
+
+    <div class="paragraph center">
+        <img class="pc-screenshot" src="img/projects/ResizedReality_Resize.gif" alt="Resizing the game window to change the level" />
+        <img class="pc-screenshot" src="img/projects/ResizedReality_FallingUI.gif" alt="UI buttons falling into the level and becoming platforms" />
+        <img class="pc-screenshot" src="img/projects/ResizedReality_Phase.gif" alt="The player phasing through a wall" />
+    </div>
+    `, "#7a1fa2"),
     new ProjectData("Overseer", "Underworld Overseer", "img/projects/Overseer.jpg", `
     <div class="paragraph">
         <strong>Underworld Overseer</strong> is a game I started working on during my internship at Myron Games. After my internship ended, I stayed until the end of the project, right before QA testing.<br /> While working on this project, I added several features to the game. I updated the existing AI to allow for a new creature to do its job.I also added a new spell to the game and worked on a few of the traps.<br /> During my stay at Myron, I also started working on some internal Blender add-ons to allow for a smoother workflow.
