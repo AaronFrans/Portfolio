@@ -37,6 +37,18 @@
     <div class="full-content">
       <h2>Work experience</h2>
 
+      <h3>Junior Odoo Software Developer</h3>
+      <h4>Quatra | Feb 2025 - Present</h4>
+      <ul>
+        <li>
+          <strong>Develop and maintain custom Odoo 18 modules in Python</strong>
+        </li>
+        <li><strong>Work on the internal Android app for the drivers</strong></li>
+        <li>
+          <strong>Work with Git pull requests, code reviews and tests</strong>
+        </li>
+      </ul>
+
       <h3>Internship Junior Game Developer</h3>
       <h4>Myron Games | Feb 2024 - July 2024</h4>
       <ul>
