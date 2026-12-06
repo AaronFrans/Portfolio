@@ -10,8 +10,7 @@
       <strong>building tools</strong>, both in engine and outside of it. At
       Myron Games I worked on <strong>Underworld Overseer</strong>, released on
       Steam, and I'm now building
-      <strong>production software in Python at Quatra</strong>. In my spare
-      time I build games, tools and a <strong>Game Boy emulator in C</strong>.
+      <strong>production software in Python at Quatra</strong>.
       <br />
       <br />I'm <strong>open to remote roles</strong> in game, tool or embedded
       development. Feel free to
