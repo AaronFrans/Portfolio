@@ -12,11 +12,11 @@ export default [
     <div class="paragraph">
         <div class="notice">
         Find the game on steam at <a href="https://store.steampowered.com/app/2909910/Underworld_Overseer/" target="_blank">Underworld Overseer</a>.
+        </div>
     </div>
 
     <div class="paragraph">
-        The unit i made while at Myron is the Bone Fairy. The Bone Fairy goes around and collects corpses for the player, once they have a corpse they will bring this corpse to a cemetery. This allows the player to easily resurrect them and get more value out of their necromancy spell.<br />
-        This was a really interesting experience since it allowed me to delve into existing AI systems and update them for this new functionality.
+        The unit i made while at Myron is the Bone Fairy. The Bone Fairy goes around and collects corpses for the player, once they have a corpse they will bring this corpse to a cemetery. This allows the player to easily resurrect them and get more value out of their necromancy spell.
     </div>
 
     <div class="paragraph center">
