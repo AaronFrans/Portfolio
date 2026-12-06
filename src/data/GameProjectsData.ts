@@ -1,6 +1,26 @@
 import ProjectData from '@/data/ProjectData.ts'
 
 export default [
+    new ProjectData("GB Emulator", "Game Boy Emulator (WIP)", "img/projects/GB_Emu.svg", `
+    <div class="paragraph center">
+        <div class="notice error">
+           <strong>This project is a work in progress.</strong>
+        </div>
+    </div>
+    <div class="paragraph">
+        <strong>Game Boy Emulator</strong> is a Game Boy (DMG) emulator I am writing in <strong>C</strong> with <strong>SDL2</strong>, following the <a href="https://www.youtube.com/@lowleveldevel1712" target="_blank">Low Level Devel</a> tutorial series. I have always been interested in how older hardware works, and an emulator is a great way to learn it from the ground up: the CPU, the memory bus, cartridges, timers and the pixel processing unit.
+    </div>
+
+    <div class="paragraph">
+        So far the emulator loads cartridges, maps memory through the bus, and fetches, decodes and executes CPU instructions through an opcode table, with the load instructions implemented. Next up are the remaining instructions, interrupts, timers and the PPU, validated against test ROMs such as Blargg's <em>cpu_instrs</em> and <em>dmg-acid2</em>. The project builds with CMake on Linux and on Windows through MSYS2, and has unit tests with the Check framework. Once the original Game Boy runs reliably, I plan to add Game Boy Color (CGB) support as well.
+    </div>
+
+    <div class="paragraph center">
+        <div class="notice">
+        Source code available on <a href="https://github.com/AaronFrans/GB_Emu" target="_blank">GitHub</a>.
+        </div>
+    </div>
+    `, "#306230"),
     new ProjectData("Overseer", "Underworld Overseer", "img/projects/Overseer.jpg", `
     <div class="paragraph">
         <strong>Underworld Overseer</strong> is a game I started working on during my internship at Myron Games. After my internship ended, I stayed until the end of the project, right before QA testing.<br /> While working on this project, I added several features to the game. I updated the existing AI to allow for a new creature to do its job.I also added a new spell to the game and worked on a few of the traps.<br /> During my stay at Myron, I also started working on some internal Blender add-ons to allow for a smoother workflow.
