@@ -4,22 +4,21 @@
 
     <div class="paragraph">
       <div>
-        I'm <strong>Aaron Frans</strong>, a Junior Game Developer.<br />
-        I'm interested in multiple facets around games, but most prominently I
-        am interested in both gameplay programming as well as developing various
-        tools that help with the development process of games.
+        I'm <strong>Aaron Frans</strong>, a developer from Belgium who got into
+        programming through games.
       </div>
 
       <div style="margin-top: 20px">
-        I've worked on
-        <router-link to="/">various projects</router-link> that revolve around
-        both AI in games as well as tools for games.
+        What I enjoy most is figuring out how things work under the hood: making
+        game characters behave in believable ways, building tools that save
+        other developers time, and lately writing a
+        <strong>Game Boy emulator</strong> to learn how old hardware works. You
+        can find these and more on my
+        <router-link to="/">projects page</router-link>.
       </div>
 
       <div style="margin-top: 40px">
-        I'm <strong>currently looking for a job</strong> as a Game developer
-        with a preference for both tool development and gameplay programming.
-        You can reach me at
+        Want to work together or just talk about games? Reach me at
         <a href="mailto:aaronfrans@hotmail.com">aaronfrans@hotmail.com</a> or
         <router-link to="/contact">through here</router-link>.
       </div>
