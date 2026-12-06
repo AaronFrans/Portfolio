@@ -209,10 +209,6 @@ h4 {
   width: 300px;
 }
 
-.tech-stack {
-  font-style: italic;
-}
-
 .photo {
   margin-top: 50px;
   text-align: center;
