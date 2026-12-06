@@ -50,7 +50,7 @@ export default [
     `, "#7a1fa2"),
     new ProjectData("Overseer", "Underworld Overseer", "img/projects/Overseer.jpg", `
     <div class="paragraph">
-        <strong>Underworld Overseer</strong> is a game I started working on during my internship at Myron Games. After my internship ended, I stayed until the end of the project, right before QA testing.<br /> While working on this project, I added several features to the game. I updated the existing AI to allow for a new creature to do its job.I also added a new spell to the game and worked on a few of the traps.<br /> During my stay at Myron, I also started working on some internal Blender add-ons to allow for a smoother workflow.
+        <strong>Underworld Overseer</strong> is a game I started working on during my internship at Myron Games. After my internship ended, I stayed until the end of the project, right before QA testing.<br /> While working on this project, I added several features to the game. I updated the existing AI to allow for a new creature to do its job. I also added a new spell to the game and worked on a few of the traps.<br /> During my stay at Myron, I also started working on some internal Blender add-ons to allow for a smoother workflow.
     </div>
     <div class="paragraph center">
         <iframe class="youtube" src="https://www.youtube.com/embed/Lp1ScH8JPB4?si=I2cB3KJxa3lGquO8" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen=""></iframe>
@@ -58,12 +58,12 @@ export default [
 
     <div class="paragraph">
         <div class="notice">
-        Find the game on steam at <a href="https://store.steampowered.com/app/2909910/Underworld_Overseer/" target="_blank">Underworld Overseer</a>.
+        Find the game on Steam at <a href="https://store.steampowered.com/app/2909910/Underworld_Overseer/" target="_blank">Underworld Overseer</a>.
         </div>
     </div>
 
     <div class="paragraph">
-        The unit i made while at Myron is the Bone Fairy. The Bone Fairy goes around and collects corpses for the player, once they have a corpse they will bring this corpse to a cemetery. This allows the player to easily resurrect them and get more value out of their necromancy spell.
+        The unit I made while at Myron is the Bone Fairy. The Bone Fairy goes around and collects corpses for the player, once they have a corpse they will bring this corpse to a cemetery. This allows the player to easily resurrect them and get more value out of their necromancy spell.
     </div>
 
     <div class="paragraph center">
@@ -78,7 +78,7 @@ export default [
     <div class="paragraph center">
     <div class="notice">
         Source code is available on <a href="https://github.com/AaronFrans/DLL-Injection" target="_blank">GitHub</a><br />
-        The Paper is available <a class="download-link" href="d/Exploring_a_Code-Injected_Aimbot_in_Doom-Aaron_Frans.pdf" target="_blank">Here</a>
+        The paper is available <a class="download-link" href="d/Exploring_a_Code-Injected_Aimbot_in_Doom-Aaron_Frans.pdf" target="_blank">here</a>
     </div>
     </div>
 
@@ -96,7 +96,7 @@ export default [
     </div>
     <div class="paragraph center">
     <div class="notice">
-        Source code available at <a href="https://github.com/AaronFrans/SnakeNN" target="_blank">Github</a>
+        Source code available on <a href="https://github.com/AaronFrans/SnakeNN" target="_blank">GitHub</a>
     </div>
     </div>
     `, "#23bd69"),
@@ -107,13 +107,13 @@ export default [
         </div>
     </div>  
     <div class="paragraph">
-        This <strong>Pokédex</strong> is made with the free to use Pokémon API from <a href="https://pokeapi.co/">pokeapi</a>. The goal of this project was to make a small app that uses an api, and lists all items from that api, then you can click one of the items to get a more detailed view of the selected item. <br />
+        This <strong>Pokédex</strong> is made with the free to use Pokémon API from <a href="https://pokeapi.co/">pokeapi</a>. The goal of this project was to make a small app that uses an API, and lists all items from that API, then you can click one of the items to get a more detailed view of the selected item. <br />
         This project was made with C# .NET
     </div>
 
     <div class="paragraph center">
-        <img class="pc-screenshot" src="img/projects/Details_Page.png" alt="The Details screen made with the poke   ex api" />
-        <img class="pc-screenshot" src="img/projects/List_Page.png" alt="The List screen made with the pokedex api" />
+        <img class="pc-screenshot" src="img/projects/Details_Page.png" alt="The Details screen made with the Pokédex API" />
+        <img class="pc-screenshot" src="img/projects/List_Page.png" alt="The List screen made with the Pokédex API" />
     </div>
     `, "#046115"),
     new ProjectData("Zombie Survival", "Zombie Survival AI", "img/projects/ZombieGame.gif", `
