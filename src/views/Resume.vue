@@ -71,15 +71,6 @@
         <li><strong>Worked in a team with weekly Scrum meetings</strong></li>
       </ul>
 
-      <h3>Maintenance of school</h3>
-      <h4>Sint-Maarten Campus | Jul 2018 - Jun 2023</h4>
-      <ul>
-        <li><strong>During Summer holidays help clean the school</strong></li>
-        <li>
-          <strong>Work in a team of 8 people to complete a large task</strong>
-        </li>
-      </ul>
-
       <h2>Educational History</h2>
 
       <h3>Bachelor's Degree - Howest, Belgium</h3>
