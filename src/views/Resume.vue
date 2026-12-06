@@ -93,30 +93,13 @@
 
       <h2>Skills</h2>
 
-      <div class="skill-set">
-        <h3>Technical</h3>
-        <SkillRate name="C#" :rate="4" />
-        <SkillRate name="C++" :rate="4" />
-        <SkillRate name="Unity" :rate="4" />
-        <SkillRate name="Javascript" :rate="4" />
-        <SkillRate name="Python" :rate="4" />
-        <SkillRate name="SQL" :rate="4" />
-        <SkillRate name="Angular" :rate="4" />
-        <SkillRate name="Software Development" :rate="3" />
-        <SkillRate name="Database Management" :rate="3" />
-        <SkillRate name="Website Development" :rate="2" />
-      </div>
-
-      <div class="skill-set">
-        <h3>Non-Technical</h3>
-        <SkillRate name="Communication" :rate="3" />
-        <SkillRate name="Work Ethic" :rate="4" />
-      </div>
-
-      <div class="skill-set">
-        <h3>Languages</h3>
-        <SkillRate name="English" :rate="4" />
-        <SkillRate name="Dutch" :rate="4" />
+      <div v-for="group in skillGroups" :key="group.name" class="skill-group">
+        <h3>{{ group.name }}</h3>
+        <ul class="tags">
+          <li v-for="skill in group.skills" :key="skill" class="tag">
+            {{ skill }}
+          </li>
+        </ul>
       </div>
       <div style="clear: both" />
       <h2>Special Diplomas</h2>
@@ -127,12 +110,37 @@
 
 <script lang="ts">
 import { defineComponent } from "vue";
-import SkillRate from "@/components/SkillRate.vue";
 
 export default defineComponent({
   name: "Resume",
-  components: {
-    SkillRate,
+  data() {
+    return {
+      skillGroups: [
+        {
+          name: "Languages",
+          skills: ["C", "C++", "C#", "Python", "JavaScript", "SQL"],
+        },
+        {
+          name: "Engines & frameworks",
+          skills: ["Unity", "Odoo", "Angular", "SDL2"],
+        },
+        {
+          name: "Tools",
+          skills: [
+            "Git",
+            "CMake",
+            "Visual Studio",
+            "VS Code",
+            "PyCharm",
+            "Android Studio",
+          ],
+        },
+        {
+          name: "Spoken",
+          skills: ["English (fluent)", "Dutch (native)"],
+        },
+      ],
+    };
   },
 });
 </script>
@@ -174,8 +182,25 @@ h4 {
   max-width: 800px;
 }
 
-.skill-set h3 {
+.skill-group h3 {
+  padding-top: 20px;
   padding-bottom: 10px;
+}
+
+.tags {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  padding: 4px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 14px;
+  white-space: nowrap;
 }
 
 .photo img {
@@ -203,9 +228,5 @@ h4 {
     padding-left: 80px;
   }
 
-  .skill-set {
-    float: left;
-    padding-right: 60px;
-  }
 }
 </style>
