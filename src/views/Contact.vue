@@ -3,7 +3,7 @@
     
     <h1>Let's get in touch</h1>
 
-    <div style="margin-bottom:40px;">I'm looking for a job !<br/>Feel free to contact me about any opportunity.</div>
+    <div style="margin-bottom:40px;">I'm <strong>open to remote roles</strong> in game, tool or embedded development.<br/>Feel free to contact me about any opportunity, or just to talk about games.</div>
 
     <ul>
       <li>
@@ -16,7 +16,7 @@
       </li>
       <li>
         <i class="fa fa-github fa-lg fa-fw"></i>
-        <a href="https://github.com/AaronFrans" target="_blank">Github</a>
+        <a href="https://github.com/AaronFrans" target="_blank">GitHub</a>
       </li>
       <li>
         <i class="fa fa-gamepad fa-lg fa-fw"></i>
