@@ -3,21 +3,19 @@
     <h1>Resume</h1>
 
     <div class="paragraph">
-      I'm a passionate Belgian developer who has explored various facets of game
-      development. Without a doubt, it is <strong>the domain of AI</strong> that
-      truly interests me. Among the many aspects of AI development, I find
-      particular joy in crafting
-      <strong>behaviors and pathfinding algorithms</strong>. These areas allow
-      me to delve deeper into the intricacies of creating intelligent systems
-      that enhance the gaming experience. Another aspect of programming I enjoy
-      is the
-      <strong
-        >development of various tools, both in engine and outside of it</strong
-      >.
+      I'm a Belgian developer with a background in game development and a
+      passion for <strong>low-level systems</strong>. I especially enjoy
+      <strong>gameplay AI</strong>, like
+      <strong>behaviors and pathfinding</strong>, and
+      <strong>building tools</strong>, both in engine and outside of it. At
+      Myron Games I worked on <strong>Underworld Overseer</strong>, released on
+      Steam, and I'm now building
+      <strong>production software in Python at Quatra</strong>. In my spare
+      time I build games, tools and a <strong>Game Boy emulator in C</strong>.
       <br />
-      <br />I'm <strong>currently looking for a job</strong> as a Game developer
-      with a preference for either tool development and gameplay programming.
-      Feel free to <router-link to="/contact">contact me</router-link>.
+      <br />I'm <strong>open to remote roles</strong> in game, tool or embedded
+      development. Feel free to
+      <router-link to="/contact">contact me</router-link>.
       <br />
 
       <div style="margin-top: 20px; margin-bottom: 20px">
