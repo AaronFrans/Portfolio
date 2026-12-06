@@ -49,29 +49,26 @@
         </li>
       </ul>
 
-      <h3>Internship Junior Game Developer</h3>
-      <h4>Myron Games | Feb 2024 - July 2024</h4>
+      <h3>Junior Game Developer (Internship)</h3>
+      <h4>Myron Games | Feb 2024 - Jul 2024</h4>
       <ul>
         <li>
-          <strong
-            >Work in an existing code base to implement new features</strong
-          >
+          <strong>Built creature AI, a new spell and traps in Unity (C#)</strong>
         </li>
-        <li><strong>Work in team and check in for daily stand-ups</strong></li>
-        <li><strong>Learn to debug and optimize a game in unity</strong></li>
+        <li>
+          <strong>Stayed on after the internship; game released on Steam</strong>
+        </li>
       </ul>
 
-      <h3>Internship Full-Stack Developer for Websites</h3>
-      <h4>Innovatus BE | Feb 2021 - Jun 2021</h4>
+      <h3>Full-Stack Developer (Internship)</h3>
+      <h4>Innovatus | Feb 2021 - Jun 2021</h4>
       <ul>
         <li>
           <strong
-            >Make the Front- and backend of the angular jobs admin site</strong
+            >Built the front and back end of an Angular jobs admin site</strong
           >
         </li>
-        <li>
-          <strong>Work in team and check in for weekly scrum meetings</strong>
-        </li>
+        <li><strong>Worked in a team with weekly Scrum meetings</strong></li>
       </ul>
 
       <h3>Maintenance of school</h3>
