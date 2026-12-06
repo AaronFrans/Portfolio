@@ -102,8 +102,8 @@
         </ul>
       </div>
       <div style="clear: both" />
-      <h2>Special Diplomas</h2>
-      <div>Finished the Oracle Database course. (2020)</div>
+      <h2>Certificates</h2>
+      <div>Oracle Database course (2020)</div>
     </div>
   </div>
 </template>
