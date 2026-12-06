@@ -183,6 +183,7 @@ h4 {
 }
 
 .skill-group h3 {
+  font-size: 1.3em;
   padding-top: 20px;
   padding-bottom: 10px;
 }
