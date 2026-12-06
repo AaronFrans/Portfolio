@@ -92,32 +92,6 @@
         </li>
       </ul>
 
-      <h3>Howest</h3>
-      <h4>Digital Arts & Entertainment | Oct 2018 - Jun 2019</h4>
-      <ul>
-        <li>
-          <strong> Learned to Program with C++.</strong>
-        </li>
-        <li>
-          <strong>
-            Learned to think critically about problems and how to solve them
-          </strong>
-        </li>
-      </ul>
-
-      <h3>Sint-Maarten Campus</h3>
-      <h4>Social & Technical Sciences | Sep 2012 - Jun 2018</h4>
-      <ul>
-        <li>
-          <strong>
-            Learned about various sciences such as: Biology, Chemistry, ...
-          </strong>
-        </li>
-        <li>
-          <strong> Learned how to communicate with people.</strong>
-        </li>
-      </ul>
-
       <h2>Skills</h2>
 
       <div class="skill-set">
