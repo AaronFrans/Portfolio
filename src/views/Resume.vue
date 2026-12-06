@@ -82,25 +82,22 @@
 
       <h2>Educational History</h2>
 
-      <h3>Howest</h3>
-      <h4>Digital Arts & Entertainment | Oct 2021 - Jun 2024</h4>
-      <ul>
-        <li><strong>Learned to Program with C++.</strong></li>
-        <li><strong>Learned to work with various engines</strong></li>
-        <li><strong>Learned the videogame pipeline</strong></li>
-      </ul>
-
-      <h3>Hogent</h3>
-      <h4>Associate Degree in Programming | Oct 2019 - Jun 2021</h4>
+      <h3>Bachelor's Degree - Howest, Belgium</h3>
+      <h4>Digital Arts & Entertainment | Sep 2021 - Jul 2024</h4>
       <ul>
         <li>
-          <strong>
-            Learned full-stack development for android web and windows
-            applications.
-          </strong>
+          <strong>Game programming in C++ and C#, engines and gameplay AI</strong>
         </li>
         <li>
-          <strong>Learned about programming ethics and time management.</strong>
+          <strong>Research project: code-injected aimbot in C++</strong>
+        </li>
+      </ul>
+
+      <h3>Associate Degree - HoGent, Belgium</h3>
+      <h4>Computer Programming | Oct 2019 - Jun 2021</h4>
+      <ul>
+        <li>
+          <strong>Full-stack development for Android, web and Windows apps</strong>
         </li>
       </ul>
 
